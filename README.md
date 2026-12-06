@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261206/leisdat/the-world-in-one-day-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 [![reward](https://make.fun/badge/news-image-20261206/leisdat/the-world-in-one-day-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 
-A one-page square newspaper summing up the world's news of **Sunday 6 December 2026**: 60 stories, 13 regions, 15 hand-drawn scenes.
+A one-page square newspaper summing up the world's news of **Sunday 6 December 2026**: 54 stories, 13 regions, 15 hand-drawn scenes.
 
 The lead: Israel says an overnight strike killed Hamas's military chief in Gaza. Around it — Ukraine counts 12 dead as the Kaniv dam is hit, Iran claims five tankers ablaze in the Strait of Hormuz, the Reko Diq hostage toll is confirmed at eight, China is reported to have tested a missile-killer in orbit, Australia swelters at 45°C while its under-16 social-media ban deletes 1.5 million accounts, and the search for MH370 resumes. Every story carries a verification label (OFFICIAL / CONFIRMED / REPORTED / CLAIM), a key figure, a "why it matters" line and its source; a DATE CHECK box names the big stories deliberately left out because they belong to other days.
 

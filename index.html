@@ -6,65 +6,66 @@
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
   html,body { width:1024px; height:1024px; overflow:hidden; }
-  body { background:#f6efdd; color:#1c2434; font-family:Verdana, Geneva, sans-serif; padding:12px 14px; }
-  .topbar { background:#152a52; color:#f6efdd; display:flex; justify-content:space-between; align-items:center; padding:7px 12px; }
-  .topbar .brand { font-family:Georgia, 'Times New Roman', serif; font-weight:bold; font-size:19px; letter-spacing:2.5px; }
-  .topbar .counts { text-align:right; font-size:11.5px; font-weight:bold; letter-spacing:1px; line-height:1.5; }
-  .topbar .counts small { font-weight:normal; font-size:9.5px; letter-spacing:.4px; opacity:.85; }
-  h1.dateline { font-family:Georgia, 'Times New Roman', serif; font-size:43px; margin-top:7px; color:#152a52; }
-  .subtitle { font-family:Georgia, serif; font-style:italic; color:#b3271e; font-size:15.5px; margin:2px 0 8px; }
+  body { background:#f6efdd; color:#1c2434; font-family:Verdana, Geneva, sans-serif; padding:5px 14px; }
+  .topbar { background:#152a52; color:#f6efdd; display:flex; justify-content:space-between; align-items:center; padding:4px 12px; }
+  .topbar .brand { font-family:Georgia, 'Times New Roman', serif; font-weight:bold; font-size:17px; letter-spacing:2.5px; }
+  .topbar .counts { text-align:right; font-size:11px; font-weight:bold; letter-spacing:1px; line-height:1.35; }
+  .topbar .counts small { font-weight:normal; font-size:9px; letter-spacing:.4px; opacity:.85; }
+  h1.dateline { font-family:Georgia, 'Times New Roman', serif; font-size:34px; margin-top:3px; color:#152a52; }
+  .subtitle { font-family:Georgia, serif; font-style:italic; color:#b3271e; font-size:14.5px; margin:0 0 3px; }
   .stats { display:flex; gap:6px; }
-  .stat { flex:1; border:1.6px solid #152a52; background:#fdfaf0; padding:4px 7px 5px; }
-  .stat b { display:block; font-family:Georgia, serif; font-size:21px; color:#b3271e; line-height:1.05; }
-  .stat span { font-size:8.6px; font-weight:bold; letter-spacing:.4px; text-transform:uppercase; color:#33405c; }
-  .timeline { margin-top:7px; border-top:1.4px solid #152a52; border-bottom:1.4px solid #152a52; padding:3.5px 2px; font-size:10.3px; white-space:nowrap; overflow:hidden; }
+  .stat { flex:1; border:1.6px solid #152a52; background:#fdfaf0; padding:2px 7px 3px; }
+  .stat b { display:block; font-family:Georgia, serif; font-size:17px; color:#b3271e; line-height:1.05; }
+  .stat span { font-size:7.3px; font-weight:bold; letter-spacing:.3px; text-transform:uppercase; color:#33405c; line-height:1.25; display:block; }
+  .timeline { margin-top:4px; border-top:1.4px solid #152a52; border-bottom:1.4px solid #152a52; padding:2.5px 2px; font-size:10px; white-space:nowrap; overflow:hidden; }
   .timeline b { color:#152a52; letter-spacing:.6px; }
   .timeline .t { font-weight:bold; color:#b3271e; }
-  .leadrow { display:flex; gap:8px; margin-top:8px; }
-  .card { border:1.5px solid #152a52; background:#fdfaf0; padding:6px 8px 5px; position:relative; }
+  .leadrow { display:flex; gap:8px; margin-top:5px; }
+  .card { border:1.5px solid #152a52; background:#fdfaf0; padding:4px 8px 3px; position:relative; }
   .card .head { display:flex; align-items:center; gap:5px; }
-  .num { background:#152a52; color:#fff; border-radius:50%; width:17px; height:17px; font-size:10.5px; font-weight:bold; display:flex; align-items:center; justify-content:center; flex:none; }
-  .lab { font-size:8px; font-weight:bold; letter-spacing:.6px; padding:1.5px 5px; color:#fff; }
+  .num { background:#152a52; color:#fff; border-radius:50%; width:16px; height:16px; font-size:10px; font-weight:bold; display:flex; align-items:center; justify-content:center; flex:none; }
+  .lab { font-size:7.8px; font-weight:bold; letter-spacing:.6px; padding:1.5px 5px; color:#fff; }
   .lab.official { background:#1e7d32; } .lab.confirmed { background:#20509e; }
   .lab.reported { background:#c78f00; } .lab.claim { background:#b3271e; }
-  .tag { font-size:8px; font-weight:bold; letter-spacing:.6px; color:#152a52; border:1.2px solid #152a52; padding:1px 4px; margin-left:auto; text-transform:uppercase; }
-  .kicker { font-size:8.6px; font-weight:bold; letter-spacing:1.1px; color:#5a6residual480; color:#5a6480; margin-top:4px; text-transform:uppercase; }
-  .card h3 { font-family:Georgia, serif; font-size:12.6px; line-height:1.16; margin:1px 0 3px; color:#141c2e; }
-  .card p { font-size:9.3px; line-height:1.32; color:#2b3448; }
+  .tag { font-size:7.8px; font-weight:bold; letter-spacing:.6px; color:#152a52; border:1.2px solid #152a52; padding:1px 4px; margin-left:auto; text-transform:uppercase; }
+  .kicker { font-size:8.2px; font-weight:bold; letter-spacing:1px; color:#5a6480; margin-top:2px; text-transform:uppercase; }
+  .card h3 { font-family:Georgia, serif; font-size:11.9px; line-height:1.12; margin:1px 0 1px; color:#141c2e; }
+  .card p { font-size:8.8px; line-height:1.22; color:#2b3448; }
   .fig { color:#b3271e; font-weight:bold; }
-  .why { font-size:8.6px; margin-top:3px; color:#2b3448; }
+  .why { font-size:8.2px; margin-top:1px; color:#2b3448; }
   .why b { color:#152a52; letter-spacing:.3px; }
-  .src { font-size:7.8px; color:#6a7390; margin-top:2.5px; }
+  .src { font-size:7.5px; color:#6a7390; margin-top:1px; }
   .scene { width:100%; display:block; }
+  .grid .scene { transform:scaleY(0.44); transform-origin:top left; margin-bottom:-24px; }
   .lead { width:640px; }
-  .lead h2 { font-family:Georgia, serif; font-size:26.5px; line-height:1.14; margin:3px 0 5px; color:#141c2e; }
-  .lead p { font-size:11.6px; line-height:1.42; }
-  .lead .why { font-size:10px; }
-  .lead .src { font-size:9px; }
-  .map { width:340px; border:1.5px solid #152a52; background:#fdfaf0; padding:6px 8px 5px; }
+  .lead h2 { font-family:Georgia, serif; font-size:22.5px; line-height:1.13; margin:2px 0 3px; color:#141c2e; }
+  .lead p { font-size:11px; line-height:1.32; }
+  .lead .why { font-size:9.6px; }
+  .lead .src { font-size:8.6px; }
+  .map { width:340px; border:1.5px solid #152a52; background:#fdfaf0; padding:5px 8px 4px; }
   .map h4 { font-size:10.5px; letter-spacing:1.2px; color:#152a52; }
   .map h4 span { color:#b3271e; }
-  .map .pins { font-size:8.4px; line-height:1.5; color:#2b3448; margin-top:3px; }
+  .map .pins { font-size:8.2px; line-height:1.42; color:#2b3448; margin-top:2px; }
   .map .pins b { color:#152a52; }
-  .grid { display:flex; gap:6px; margin-top:6px; }
+  .grid { display:flex; gap:6px; margin-top:4px; }
   .grid .card { flex:1; }
-  .bottom { display:flex; gap:8px; margin-top:7px; }
-  .also { width:664px; border-top:2px solid #152a52; padding-top:4px; }
-  .also h4, .datecheck h4 { font-size:11px; letter-spacing:1.2px; color:#152a52; margin-bottom:3px; }
-  .also ol { list-style:none; font-size:9.2px; line-height:1.44; color:#2b3448; columns:2; column-gap:18px; }
+  .bottom { margin-top:4px; }
+  .also { border-top:2px solid #152a52; padding-top:2px; }
+  .also h4, .datecheck h4 { font-size:10.5px; letter-spacing:1.2px; color:#152a52; margin-bottom:1px; }
+  .also ol { list-style:none; font-size:6.9px; line-height:1.12; color:#2b3448; columns:3; column-gap:16px; }
   .also ol b { color:#152a52; }
-  .also .s { color:#6a7390; font-size:8.4px; }
-  .datecheck { width:316px; border:1.8px solid #b3271e; background:#fdf6ec; padding:5px 9px; }
-  .datecheck h4 { color:#b3271e; }
-  .datecheck p { font-size:9.2px; line-height:1.45; color:#2b3448; }
-  .footer { margin-top:6px; border-top:1.4px solid #152a52; padding-top:3px; font-size:8.6px; color:#5a6480; display:flex; justify-content:space-between; }
+  .also .s { color:#6a7390; font-size:7.6px; }
+  .datecheck { margin-top:4px; border:1.8px solid #b3271e; background:#fdf6ec; padding:3px 9px; }
+  .datecheck h4 { color:#b3271e; display:inline; margin-right:6px; }
+  .datecheck p { font-size:8.5px; line-height:1.35; color:#2b3448; display:inline; }
+  .footer { margin-top:4px; border-top:1.4px solid #152a52; padding-top:2px; font-size:8.4px; color:#5a6480; display:flex; justify-content:space-between; }
   .footer .dot { display:inline-block; width:8px; height:8px; border-radius:2px; margin:0 3px 0 8px; vertical-align:-1px; }
 </style>
 </head>
 <body>
   <div class="topbar">
     <div class="brand">THE WORLD IN ONE DAY</div>
-    <div class="counts">60 STORIES &middot; 13 REGIONS &middot; 15 DRAWN SCENES<br><small>ALL HAPPENED OR FIRST REPORTED ON SUN 6 DEC 2026</small></div>
+    <div class="counts">54 STORIES &middot; 13 REGIONS &middot; 15 DRAWN SCENES<br><small>ALL HAPPENED OR FIRST REPORTED ON SUN 6 DEC 2026</small></div>
   </div>
 
   <h1 class="dateline">Sunday 6 December 2026</h1>
@@ -86,7 +87,7 @@
       <div class="head"><span class="num">1</span><span class="lab reported">REPORTED</span><span class="tag">War</span></div>
       <div class="kicker">Middle East &middot; Gaza</div>
       <h2>Israel says strike kills Hamas&rsquo;s military chief in Gaza</h2>
-      <svg class="scene" height="118" viewBox="0 0 620 118" preserveAspectRatio="none" aria-label="Gaza skyline at night with a smoke plume">
+      <svg class="scene" height="36" viewBox="0 0 620 118" preserveAspectRatio="none" aria-label="Gaza skyline at night with a smoke plume">
         <rect x="0" y="0" width="620" height="118" fill="#1d2b4d"/>
         <circle cx="548" cy="24" r="13" fill="#e8e2cc"/>
         <rect x="0" y="86" width="620" height="32" fill="#101a30"/>
@@ -104,14 +105,14 @@
         <rect x="196" y="30" width="26" height="14" rx="7" fill="#31456e"/>
         <path d="M209 44 L209 60" stroke="#31456e" stroke-width="3"/>
       </svg>
-      <p>Israel&rsquo;s prime minister&rsquo;s office says <span class="fig">Nafez Sabih</span>, chief of Hamas&rsquo;s military wing, the al-Qassam Brigades, was killed in an Israeli strike in the night from Saturday to Sunday. A source at Gaza&rsquo;s al-Shifa hospital reports at least <span class="fig">four dead</span> in a strike on a residential building. Hamas has not confirmed its commander&rsquo;s death.</p>
+      <p>Israel&rsquo;s prime minister&rsquo;s office says <span class="fig">Nafez Sabih</span>, chief of Hamas&rsquo;s military wing, the al-Qassam Brigades, was killed in an Israeli strike overnight Saturday. A source at Gaza&rsquo;s al-Shifa hospital reports at least <span class="fig">four dead</span> in a strike on a residential building. Hamas has not confirmed the death.</p>
       <div class="why"><b>WHY IT MATTERS</b> &mdash; Sabih was the highest-ranking Hamas military leader in Gaza; his reported killing tests the ceasefire&rsquo;s hold.</div>
       <div class="src">Sun &middot; PM office via AFP wires &middot; hospital source</div>
     </div>
 
     <div class="map">
       <h4>WHERE IT HAPPENED <span>&mdash; pins = picture numbers</span></h4>
-      <svg id="dotmap" width="322" height="168" viewBox="0 0 322 168"></svg>
+      <svg id="dotmap" width="322" height="126" viewBox="0 0 322 168" preserveAspectRatio="none"></svg>
       <div class="pins"><b>1</b> Gaza &middot; <b>2</b> Ukraine &middot; <b>3</b> Hormuz &middot; <b>4</b> Reko Diq &middot; <b>5</b> China, in orbit &middot; <b>6</b> Senegal &middot; <b>7</b> South Australia &middot; <b>8</b> Australia &middot; <b>9</b> Gambia &middot; <b>10</b> Zaporizhzhia &middot; <b>11</b> Detroit &middot; <b>12</b> Adelaide &middot; <b>13</b> French ports &middot; <b>14</b> Uvira &middot; <b>15</b> Indian Ocean</div>
     </div>
   </div>
@@ -163,7 +164,7 @@
         <rect x="18" y="29" width="14" height="6" fill="#33405c"/><circle cx="22" cy="36" r="2.6" fill="#141c2e"/><circle cx="29" cy="36" r="2.6" fill="#141c2e"/>
       </svg>
       <p>Pakistan says all attackers are dead; the <span class="fig">8 hostages</span> killed were 1 Australian, 2 South Africans, 5 Pakistanis.</p>
-      <div class="why"><b>WHY</b> &mdash; Barrick&rsquo;s giant copper-gold project is now a target.</div>
+      <div class="why"><b>WHY</b> &mdash; Barrick&rsquo;s giant project is now a target.</div>
       <div class="src">Sun &middot; Pakistan govt &middot; wires</div>
     </div>
     <div class="card">
@@ -247,7 +248,7 @@
         <circle cx="140" cy="30" r="8" fill="#b3271e"/><circle cx="34" cy="30" r="8" fill="#1e7d32"/>
       </svg>
       <p>More than <span class="fig">1.1 million</span> registered voters; President Barrow faces six challengers. Results awaited.</p>
-      <div class="why"><b>WHY</b> &mdash; A third-term bid tests Gambia&rsquo;s young democracy.</div>
+      <div class="why"><b>WHY</b> &mdash; Tests Gambia&rsquo;s young democracy.</div>
       <div class="src">Sun &middot; wires</div>
     </div>
     <div class="card">
@@ -298,7 +299,7 @@
         <path d="M96 34 L104 20" stroke="#7a4a21" stroke-width="3"/>
       </svg>
       <p>Australia 371 &amp; <span class="fig">271/4</span> (Head 142*) lead England 286 by <span class="fig">356</span>; at 2&ndash;0 up, a draw keeps the urn.</p>
-      <div class="why"><b>WHY</b> &mdash; England must win in Adelaide to keep the Ashes alive.</div>
+      <div class="why"><b>WHY</b> &mdash; England must win or the Ashes are gone.</div>
       <div class="src">Sun &middot; BBC &middot; in progress</div>
     </div>
     <div class="card" style="flex:1.06">
@@ -354,58 +355,52 @@
 
   <div class="bottom">
     <div class="also">
-      <h4>ALSO ON SUNDAY &mdash; 45 more stories, each with its source</h4>
+      <h4>ALSO ON SUNDAY &mdash; 39 more stories, each with its source</h4>
       <ol>
         <li><b>16 Israel</b> &mdash; Eisenkot faces tonight&rsquo;s deadline to form a government, or elections follow <span class="s">&middot; wires</span></li>
         <li><b>17 Venezuela</b> &mdash; Stones thrown at Machado&rsquo;s convoy on a basilica pilgrimage; no injuries <span class="s">&middot; wires</span></li>
-        <li><b>18 Lebanon</b> &mdash; Hezbollah opens a political campaign to defend its existence; Beirut roads blocked, day 5 <span class="s">&middot; wires</span></li>
+        <li><b>18 Lebanon</b> &mdash; Hezbollah opens a campaign to defend its existence; Beirut roads blocked <span class="s">&middot; wires</span></li>
         <li><b>19 Yemen</b> &mdash; Houthis threaten Riyadh&rsquo;s Al-Faisaliah Tower and Aramco HQ <span class="s">&middot; wires</span></li>
-        <li><b>20 Riyadh</b> &mdash; Saudi defences intercept two Houthi drones; coalition destroys a Sanaa missile launcher <span class="s">&middot; Arab News</span></li>
+        <li><b>20 Riyadh</b> &mdash; Saudi defences intercept two Houthi drones; Sanaa launcher destroyed <span class="s">&middot; Arab News</span></li>
         <li><b>21 Yemen</b> &mdash; Government claims eight strikes on Houthi positions in Taiz <span class="s">&middot; wires</span></li>
         <li><b>22 Yemen</b> &mdash; Houthis report eight killed in fresh Saudi airstrikes <span class="s">&middot; wires</span></li>
         <li><b>23 France</b> &mdash; Paris to halve tourist visas granted to Russians in 2027 <span class="s">&middot; wires</span></li>
-        <li><b>24 Ukraine</b> &mdash; UK weighs backing Poland&rsquo;s call for NATO to down Russian missiles over Ukraine <span class="s">&middot; Le Monde</span></li>
+        <li><b>24 Ukraine</b> &mdash; UK weighs backing Poland&rsquo;s call for NATO to down Russian missiles <span class="s">&middot; Le Monde</span></li>
         <li><b>25 Ukraine</b> &mdash; Lavrov: Moscow will &ldquo;never&rdquo; accept Ukraine joining NATO <span class="s">&middot; Politico Europe</span></li>
         <li><b>26 Ukraine</b> &mdash; CIA chief Ratcliffe: Russia unlikely to weigh a peace deal before spring <span class="s">&middot; Reuters</span></li>
         <li><b>27 Pakistan</b> &mdash; Islamabad blames an Indian &ldquo;proxy&rdquo; for Reko Diq; Delhi calls it propaganda <span class="s">&middot; The Hindu</span></li>
         <li><b>28 S. China Sea</b> &mdash; China water-cannons a Philippine vessel, Manila says <span class="s">&middot; The Hindu</span></li>
-        <li><b>29 Madagascar</b> &mdash; Arrest warrant for ex-president Rajoelina over five Boeing 777s sent to Iran <span class="s">&middot; Jeune Afrique</span></li>
-        <li><b>30 New Zealand</b> &mdash; Labour wins a second recount from last month&rsquo;s election; a setback for PM Luxon <span class="s">&middot; Straits Times</span></li>
-        <li><b>31 Ecuador</b> &mdash; Torrential rain brings floods and landslides: at least 1 dead, 3 missing <span class="s">&middot; Al Jazeera</span></li>
-        <li><b>32 Azores</b> &mdash; Flash floods injure at least five and displace dozens on S&atilde;o Miguel <span class="s">&middot; Al Jazeera</span></li>
+        <li><b>29 Madagascar</b> &mdash; Warrant for ex-president Rajoelina over five Boeing 777s sent to Iran <span class="s">&middot; Jeune Afrique</span></li>
+        <li><b>30 New Zealand</b> &mdash; Labour wins a second recount from last month&rsquo;s election; setback for PM Luxon <span class="s">&middot; Straits Times</span></li>
+        <li><b>31 Ecuador</b> &mdash; Torrential rain, floods and landslides: at least 1 dead, 3 missing <span class="s">&middot; Al Jazeera</span></li>
+        <li><b>32 Azores</b> &mdash; Flash floods injure five and displace dozens on S&atilde;o Miguel <span class="s">&middot; Al Jazeera</span></li>
         <li><b>33 Indonesia</b> &mdash; Three die as a market building collapses in East Java <span class="s">&middot; The Hindu</span></li>
         <li><b>34 Sri Lanka</b> &mdash; Police arrest 120 in online-scam raids: 39 Chinese, 79 Vietnamese <span class="s">&middot; Straits Times</span></li>
-        <li><b>35 Sydney</b> &mdash; Man arrested at Bondi during a tribute to victims of last year&rsquo;s attack <span class="s">&middot; ABC</span></li>
+        <li><b>35 Sydney</b> &mdash; Man arrested at Bondi during a tribute to last year&rsquo;s attack victims <span class="s">&middot; ABC</span></li>
         <li><b>36 Australia</b> &mdash; Surfer in his twenties killed by a shark south of Narooma, NSW <span class="s">&middot; wires</span></li>
         <li><b>37 Channel</b> &mdash; Three migrants dead in two days of small-boat crossings <span class="s">&middot; wires</span></li>
-        <li><b>38 UK</b> &mdash; MI6 chief: AI poses &ldquo;catastrophic&rdquo; cyber risks; 600,000+ Russian troops killed, she says <span class="s">&middot; wires</span></li>
+        <li><b>38 UK</b> &mdash; MI6 chief: AI poses &ldquo;catastrophic&rdquo; cyber risks; 600k+ Russian troops killed <span class="s">&middot; wires</span></li>
         <li><b>39 AI safety</b> &mdash; OpenAI and Anthropic race to shield internet encryption from AI attacks <span class="s">&middot; wires</span></li>
-        <li><b>40 US</b> &mdash; Washington opens a fraud audit of the H-1B and PERM visa programmes <span class="s">&middot; The Hindu</span></li>
+        <li><b>40 US</b> &mdash; Washington opens a fraud audit of H-1B and PERM visas <span class="s">&middot; The Hindu</span></li>
         <li><b>41 US</b> &mdash; Trump warns firms not building in America could face 300% tariffs <span class="s">&middot; wires</span></li>
         <li><b>42 Japan</b> &mdash; Honda names Mahito Shikama, 49, president from 1 April 2027 <span class="s">&middot; Japan Times</span></li>
         <li><b>43 Japan</b> &mdash; EVs pass 5% of new-car sales for the first time <span class="s">&middot; Nikkei Asia</span></li>
-        <li><b>44 Japan</b> &mdash; Income bar for the &ldquo;Highly Skilled Professional&rdquo; visa set at &yen;15 million <span class="s">&middot; Japan Times</span></li>
+        <li><b>44 Japan</b> &mdash; &ldquo;Highly Skilled Professional&rdquo; visa income bar set at &yen;15 million <span class="s">&middot; Japan Times</span></li>
         <li><b>45 South Korea</b> &mdash; Exports tipped to reach $1.4 trillion in 2027 <span class="s">&middot; KITA via Yonhap</span></li>
-        <li><b>46 Indonesia</b> &mdash; Jakarta pitches investors a $194B project portfolio, energy to smart cities <span class="s">&middot; The Hindu</span></li>
-        <li><b>47 Oman</b> &mdash; Fitch sees the hydrocarbon economy growing 12% in 2027 as Hormuz stabilises <span class="s">&middot; The National</span></li>
-        <li><b>48 Dubai</b> &mdash; Briton Ryan Cornelius, 72, freed after 18 years in detention <span class="s">&middot; The Guardian</span></li>
-        <li><b>49 Argentina</b> &mdash; $1.1B left the banks in October, the most in a year, on Milei fears <span class="s">&middot; wires</span></li>
-        <li><b>50 Mercosur</b> &mdash; Presidents rap EU restrictive trade measures at the Montevideo summit <span class="s">&middot; wires</span></li>
-        <li><b>51 Europe</b> &mdash; Carmakers in &ldquo;existential crisis&rdquo; as China&rsquo;s Geely vows a UK EV price war <span class="s">&middot; wires</span></li>
-        <li><b>52 Cyber</b> &mdash; 122 ransomware claims logged worldwide in 48 hours <span class="s">&middot; RansomLook</span></li>
-        <li><b>53 Greenland</b> &mdash; US expands military operations and presence to guard the Arctic approach <span class="s">&middot; wires</span></li>
-        <li><b>54 Israel</b> &mdash; Israel asks the UN Security Council to move its Syria meeting from 11&ndash;12 Dec <span class="s">&middot; wires</span></li>
-        <li><b>55 Doha</b> &mdash; Saudi, Egyptian, Pakistani and Turkish foreign ministers meet on regional tensions <span class="s">&middot; Arab News</span></li>
-        <li><b>56 Syria</b> &mdash; Al-Sharaa: Damascus awaits a new Israeli government for a security deal <span class="s">&middot; Arab News</span></li>
-        <li><b>57 NBA Cup</b> &mdash; Spurs 129&ndash;122 Mavericks and Hawks 107&ndash;98 76ers complete the quarter-finals <span class="s">&middot; AP</span></li>
-        <li><b>58 NHL</b> &mdash; Capitals rout Flames 10&ndash;3 in Ovechkin&rsquo;s 1,600th NHL game <span class="s">&middot; wires</span></li>
-        <li><b>59 US football</b> &mdash; Georgia 34&ndash;17 Texas, Indiana 31&ndash;21 UCLA, Wake Forest 34&ndash;31 Miami take conference titles <span class="s">&middot; wires</span></li>
-        <li><b>60 UFC</b> &mdash; In Saudi Arabia, Roman Kopylov outpoints ex-champion Israel Adesanya, unanimous decision <span class="s">&middot; wires</span></li>
+        <li><b>46 Indonesia</b> &mdash; Jakarta pitches investors a $194B project portfolio <span class="s">&middot; The Hindu</span></li>
+        <li><b>47 Oman</b> &mdash; Fitch sees Oman&rsquo;s economy growing 12% in 2027 as Hormuz stabilises <span class="s">&middot; The National</span></li>
+        <li><b>48 Argentina</b> &mdash; $1.1B left the banks in October, most in a year, on Milei fears <span class="s">&middot; wires</span></li>
+        <li><b>49 Mercosur</b> &mdash; Presidents rap EU trade measures at the Montevideo summit <span class="s">&middot; wires</span></li>
+        <li><b>50 Europe</b> &mdash; Carmakers in &ldquo;existential crisis&rdquo; as Geely vows UK EV price war <span class="s">&middot; wires</span></li>
+        <li><b>51 NBA Cup</b> &mdash; Spurs 129&ndash;122 Mavericks, Hawks 107&ndash;98 76ers complete the quarters <span class="s">&middot; AP</span></li>
+        <li><b>52 NHL</b> &mdash; Capitals rout Flames 10&ndash;3 in Ovechkin&rsquo;s 1,600th NHL game <span class="s">&middot; wires</span></li>
+        <li><b>53 US football</b> &mdash; Georgia 34&ndash;17 Texas, Indiana 31&ndash;21 UCLA take conference titles <span class="s">&middot; wires</span></li>
+        <li><b>54 UFC</b> &mdash; In Saudi Arabia, Roman Kopylov outpoints ex-champion Israel Adesanya <span class="s">&middot; wires</span></li>
       </ol>
     </div>
     <div class="datecheck">
       <h4>DATE CHECK</h4>
-      <p>Left out on purpose &mdash; not Sunday&rsquo;s news: <b>Nidal Hasan executed</b> by firing squad (Sat 5 Dec, led yesterday&rsquo;s edition) &middot; <b>Fujian tunnel fire, 26 dead</b> (night of 4 Dec) &middot; <b>Bitcoin&rsquo;s sub-$41,000 low</b> (Fri 5 Dec; Sunday ticker $43,793, &minus;2.9% in 24h) &middot; <b>TSMC&rsquo;s fifth Arizona fab</b> groundbreaking (4 Dec, US) &middot; <b>Abu Dhabi GP result</b> &mdash; the race starts 13:00 UTC today, after this edition closed; Hadjar took Saturday&rsquo;s pole.</p>
+      <p>Not Sunday&rsquo;s news: <b>Nidal Hasan executed</b> (Sat 5 Dec) &middot; <b>Fujian tunnel fire, 26 dead</b> (night of 4 Dec) &middot; <b>Bitcoin&rsquo;s sub-$41,000 low</b> (Fri 5 Dec) &middot; <b>TSMC&rsquo;s fifth Arizona fab</b> (4 Dec, US) &middot; <b>Abu Dhabi GP result</b> &mdash; race starts 13:00 UTC today.</p>
     </div>
   </div>
 
